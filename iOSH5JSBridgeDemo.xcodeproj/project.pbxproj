@@ -1,0 +1,393 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		110000012A00000100000001 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000002 /* main.m */; };
+		110000012A00000100000003 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000004 /* AppDelegate.m */; };
+		110000012A00000100000005 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000006 /* SceneDelegate.m */; };
+		110000012A00000100000007 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000008 /* ViewController.m */; };
+		110000012A00000100000009 /* JSBridgeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A0000010000000A /* JSBridgeManager.m */; };
+		110000012A0000010000000B /* WeChatService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A0000010000000C /* WeChatService.m */; };
+		110000012A0000010000000D /* AlipayService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A0000010000000E /* AlipayService.m */; };
+		110000012A0000010000000F /* MediaService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000010 /* MediaService.m */; };
+		110000012A00000100000011 /* PermissionService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000012 /* PermissionService.m */; };
+		110000012A00000100000013 /* FileService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000014 /* FileService.m */; };
+		110000012A00000100000015 /* QRCodeService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000016 /* QRCodeService.m */; };
+		110000012A00000100000017 /* RouterService.m in Sources */ = {isa = PBXBuildFile; fileRef = 110000012A00000100000018 /* RouterService.m */; };
+		110000012A00000100000019 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 110000012A0000010000001A /* index.html */; };
+		110000012A0000010000001B /* jsbridge.js in Resources */ = {isa = PBXBuildFile; fileRef = 110000012A0000010000001C /* jsbridge.js */; };
+		110000012A0000010000001D /* style.css in Resources */ = {isa = PBXBuildFile; fileRef = 110000012A0000010000001E /* style.css */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		110000012A00000100000000 /* iOSH5JSBridgeDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSH5JSBridgeDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		110000012A00000100000002 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		110000012A00000100000004 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		110000012A0000010000001F /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		110000012A00000100000006 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		110000012A00000100000020 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		110000012A00000100000008 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		110000012A00000100000021 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		110000012A0000010000000A /* JSBridgeManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = JSBridgeManager.m; sourceTree = "<group>"; };
+		110000012A00000100000022 /* JSBridgeManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = JSBridgeManager.h; sourceTree = "<group>"; };
+		110000012A0000010000000C /* WeChatService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WeChatService.m; sourceTree = "<group>"; };
+		110000012A00000100000023 /* WeChatService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WeChatService.h; sourceTree = "<group>"; };
+		110000012A0000010000000E /* AlipayService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AlipayService.m; sourceTree = "<group>"; };
+		110000012A00000100000024 /* AlipayService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AlipayService.h; sourceTree = "<group>"; };
+		110000012A00000100000010 /* MediaService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MediaService.m; sourceTree = "<group>"; };
+		110000012A00000100000025 /* MediaService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MediaService.h; sourceTree = "<group>"; };
+		110000012A00000100000012 /* PermissionService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PermissionService.m; sourceTree = "<group>"; };
+		110000012A00000100000026 /* PermissionService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PermissionService.h; sourceTree = "<group>"; };
+		110000012A00000100000014 /* FileService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = FileService.m; sourceTree = "<group>"; };
+		110000012A00000100000027 /* FileService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FileService.h; sourceTree = "<group>"; };
+		110000012A00000100000016 /* QRCodeService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = QRCodeService.m; sourceTree = "<group>"; };
+		110000012A00000100000028 /* QRCodeService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QRCodeService.h; sourceTree = "<group>"; };
+		110000012A00000100000018 /* RouterService.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RouterService.m; sourceTree = "<group>"; };
+		110000012A00000100000029 /* RouterService.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RouterService.h; sourceTree = "<group>"; };
+		110000012A0000010000001A /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = index.html; sourceTree = "<group>"; };
+		110000012A0000010000001C /* jsbridge.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = jsbridge.js; sourceTree = "<group>"; };
+		110000012A0000010000001E /* style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = style.css; sourceTree = "<group>"; };
+		110000012A0000010000002A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		110000012A0000010000002B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		110000012A0000010000002C = {
+			isa = PBXGroup;
+			children = (
+				110000012A0000010000002D /* iOSH5JSBridgeDemo */,
+				110000012A0000010000002E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		110000012A0000010000002D /* iOSH5JSBridgeDemo */ = {
+			isa = PBXGroup;
+			children = (
+				110000012A0000010000001F /* AppDelegate.h */,
+				110000012A00000100000004 /* AppDelegate.m */,
+				110000012A00000100000020 /* SceneDelegate.h */,
+				110000012A00000100000006 /* SceneDelegate.m */,
+				110000012A00000100000021 /* ViewController.h */,
+				110000012A00000100000008 /* ViewController.m */,
+				110000012A00000100000002 /* main.m */,
+				110000012A0000010000002A /* Info.plist */,
+				110000012A0000010000002F /* JSBridge */,
+				110000012A00000100000030 /* Services */,
+				110000012A00000100000031 /* WebResources */,
+			);
+			path = iOSH5JSBridgeDemo;
+			sourceTree = "<group>";
+		};
+		110000012A0000010000002F /* JSBridge */ = {
+			isa = PBXGroup;
+			children = (
+				110000012A00000100000022 /* JSBridgeManager.h */,
+				110000012A0000010000000A /* JSBridgeManager.m */,
+			);
+			path = JSBridge;
+			sourceTree = "<group>";
+		};
+		110000012A00000100000030 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				110000012A00000100000023 /* WeChatService.h */,
+				110000012A0000010000000C /* WeChatService.m */,
+				110000012A00000100000024 /* AlipayService.h */,
+				110000012A0000010000000E /* AlipayService.m */,
+				110000012A00000100000025 /* MediaService.h */,
+				110000012A00000100000010 /* MediaService.m */,
+				110000012A00000100000026 /* PermissionService.h */,
+				110000012A00000100000012 /* PermissionService.m */,
+				110000012A00000100000027 /* FileService.h */,
+				110000012A00000100000014 /* FileService.m */,
+				110000012A00000100000028 /* QRCodeService.h */,
+				110000012A00000100000016 /* QRCodeService.m */,
+				110000012A00000100000029 /* RouterService.h */,
+				110000012A00000100000018 /* RouterService.m */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		110000012A00000100000031 /* WebResources */ = {
+			isa = PBXGroup;
+			children = (
+				110000012A0000010000001A /* index.html */,
+				110000012A0000010000001C /* jsbridge.js */,
+				110000012A0000010000001E /* style.css */,
+			);
+			path = WebResources;
+			sourceTree = "<group>";
+		};
+		110000012A0000010000002E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				110000012A00000100000000 /* iOSH5JSBridgeDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		110000012A00000100000032 /* iOSH5JSBridgeDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 110000012A00000100000033 /* Build configuration list for PBXNativeTarget "iOSH5JSBridgeDemo" */;
+			buildPhases = (
+				110000012A00000100000034 /* Sources */,
+				110000012A0000010000002B /* Frameworks */,
+				110000012A00000100000035 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iOSH5JSBridgeDemo;
+			productName = iOSH5JSBridgeDemo;
+			productReference = 110000012A00000100000000 /* iOSH5JSBridgeDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		110000012A00000100000036 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1400;
+				TargetAttributes = {
+					110000012A00000100000032 = {
+						CreatedOnToolsVersion = 14.0;
+					};
+				};
+			};
+			buildConfigurationList = 110000012A00000100000037 /* Build configuration list for PBXProject "iOSH5JSBridgeDemo" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 110000012A0000010000002C;
+			productRefGroup = 110000012A0000010000002E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				110000012A00000100000032 /* iOSH5JSBridgeDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		110000012A00000100000035 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110000012A00000100000019 /* index.html in Resources */,
+				110000012A0000010000001B /* jsbridge.js in Resources */,
+				110000012A0000010000001D /* style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		110000012A00000100000034 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110000012A00000100000001 /* main.m in Sources */,
+				110000012A00000100000003 /* AppDelegate.m in Sources */,
+				110000012A00000100000005 /* SceneDelegate.m in Sources */,
+				110000012A00000100000007 /* ViewController.m in Sources */,
+				110000012A00000100000009 /* JSBridgeManager.m in Sources */,
+				110000012A0000010000000B /* WeChatService.m in Sources */,
+				110000012A0000010000000D /* AlipayService.m in Sources */,
+				110000012A0000010000000F /* MediaService.m in Sources */,
+				110000012A00000100000011 /* PermissionService.m in Sources */,
+				110000012A00000100000013 /* FileService.m in Sources */,
+				110000012A00000100000015 /* QRCodeService.m in Sources */,
+				110000012A00000100000017 /* RouterService.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		110000012A00000100000038 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMPOUND_ASSIGN_CONFIG = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOTCLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		110000012A00000100000039 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMPOUND_ASSIGN_CONFIG = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOTCLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		110000012A0000010000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = iOSH5JSBridgeDemo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.iOSH5JSBridgeDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		110000012A0000010000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = iOSH5JSBridgeDemo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.demo.iOSH5JSBridgeDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		110000012A00000100000037 /* Build configuration list for PBXProject "iOSH5JSBridgeDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000012A00000100000038 /* Debug */,
+				110000012A00000100000039 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		110000012A00000100000033 /* Build configuration list for PBXNativeTarget "iOSH5JSBridgeDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000012A0000010000003A /* Debug */,
+				110000012A0000010000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 110000012A00000100000036 /* Project object */;
+}

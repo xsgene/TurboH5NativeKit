@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>iOS H5 JSBridge 功能测试</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jsbridge.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h1>iOS Native & H5 JSBridge</h1>
+        <p>统一 WKWebView 消息桥测试 Demo</p>
+    </div>
+
+    <!-- 微信相关功能 -->
+    <div class="card-group">
+        <div class="card-title">微信功能 (登录/分享/支付)</div>
+        <div class="btn-grid">
+            <button class="btn btn-wechat" onclick="testWeChatAuth()">微信授权登录</button>
+            <button class="btn btn-wechat" onclick="testWeChatShare()">微信分享</button>
+            <button class="btn btn-wechat" onclick="testWeChatPay()">微信支付</button>
+        </div>
+    </div>
+
+    <!-- 支付宝相关功能 -->
+    <div class="card-group">
+        <div class="card-title">支付宝功能 (登录/支付)</div>
+        <div class="btn-grid">
+            <button class="btn btn-alipay" onclick="testAlipayAuth()">支付宝授权登录</button>
+            <button class="btn btn-alipay" onclick="testAlipayPay()">支付宝支付</button>
+        </div>
+    </div>
+
+    <!-- 媒体与多媒体 -->
+    <div class="card-group">
+        <div class="card-title">相机与相册</div>
+        <div class="btn-grid">
+            <button class="btn btn-purple" onclick="testTakePhoto()">相机拍照</button>
+            <button class="btn btn-purple" onclick="testPickMedia()">选取相册图片/视频</button>
+            <button class="btn btn-purple" onclick="testScanQRCode()">相机扫码</button>
+        </div>
+    </div>
+
+    <!-- 权限管理 -->
+    <div class="card-group">
+        <div class="card-title">麦克风权限</div>
+        <div class="btn-grid">
+            <button class="btn btn-warning" onclick="testQueryMic()">查询麦克风权限</button>
+            <button class="btn btn-warning" onclick="testRequestMic()">申请麦克风权限</button>
+        </div>
+    </div>
+
+    <!-- 文件与二维码 -->
+    <div class="card-group">
+        <div class="card-title">文件处理与二维码</div>
+        <div class="btn-grid">
+            <button class="btn" onclick="testDownloadFile()">文件下载</button>
+            <button class="btn" onclick="testSaveNetworkImage()">下载网络图片到相册</button>
+            <button class="btn" onclick="testGenerateQRCode()">生成二维码存相册</button>
+            <button class="btn" onclick="testOpenExternalLink()">打开外部链接</button>
+        </div>
+    </div>
+
+    <!-- 图片展示预览区域 -->
+    <div id="previewCard" class="card-group" style="display: none;">
+        <div class="card-title">图片/二维码预览</div>
+        <div class="preview-container">
+            <img id="previewImg" src="" alt="预览图片">
+        </div>
+    </div>
+
+    <!-- 日志输出控制台 -->
+    <div class="log-title">
+        <h3>实时日志输出</h3>
+        <button class="clear-btn" onclick="clearLog()">清空日志</button>
+    </div>
+    <div id="logConsole" class="log-container">
+        [System] 页面初始化完成，等待 JSBridge 指令...<br>
+    </div>
+
+    <script>
+        function log(msg, obj) {
+            var consoleEl = document.getElementById('logConsole');
+            var time = new Date().toLocaleTimeString();
+            var text = '[' + time + '] ' + msg;
+            if (obj) {
+                text += '<br>&nbsp;&nbsp;' + JSON.stringify(obj, null, 2).replace(/\n/g, '<br>&nbsp;&nbsp;');
+            }
+            consoleEl.innerHTML = text + '<br><br>' + consoleEl.innerHTML;
+        }
+
+        function clearLog() {
+            document.getElementById('logConsole').innerHTML = '[System] 日志已清空<br>';
+            document.getElementById('previewCard').style.display = 'none';
+        }
+
+        function showPreview(src) {
+            var card = document.getElementById('previewCard');
+            var img = document.getElementById('previewImg');
+            img.src = src;
+            card.style.display = 'block';
+        }
+
+        // 1. 微信功能测试
+        function testWeChatAuth() {
+            log('调用: 微信授权登录');
+            window.JSBridge.call('wechatAuthLogin', { scope: 'snsapi_userinfo', state: 'state123' }, function (res) {
+                log('回调: 微信授权登录', res);
+            });
+        }
+
+        function testWeChatShare() {
+            log('调用: 微信分享');
+            window.JSBridge.call('wechatShare', {
+                type: 'web',
+                title: 'H5混合开发框架Demo',
+                description: '体验流畅的 Native 与 H5 交互Bridge功能',
+                url: 'https://www.apple.com',
+                scene: 0 // 0: 聊天, 1: 朋友圈
+            }, function (res) {
+                log('回调: 微信分享', res);
+            });
+        }
+
+        function testWeChatPay() {
+            log('调用: 微信支付');
+            window.JSBridge.call('wechatPay', {
+                partnerId: '1900000109',
+                prepayId: 'wx202600000001',
+                package: 'Sign=WXPay',
+                nonceStr: 'abcdef123456',
+                timeStamp: '1610000000',
+                sign: 'MOCK_SIGN_DATA'
+            }, function (res) {
+                log('回调: 微信支付', res);
+            });
+        }
+
+        // 2. 支付宝功能测试
+        function testAlipayAuth() {
+            log('调用: 支付宝授权登录');
+            window.JSBridge.call('alipayAuthLogin', {
+                authInfo: 'app_id=2021000000000000&biz_type=openservice'
+            }, function (res) {
+                log('回调: 支付宝授权登录', res);
+            });
+        }
+
+        function testAlipayPay() {
+            log('调用: 支付宝支付');
+            window.JSBridge.call('alipayPay', {
+                orderString: 'app_id=2021000000000000&out_trade_no=20260001'
+            }, function (res) {
+                log('回调: 支付宝支付', res);
+            });
+        }
+
+        // 3. 相机与相册
+        function testTakePhoto() {
+            log('调用: 相机拍照');
+            window.JSBridge.call('takePhoto', {}, function (res) {
+                log('回调: 相机拍照', res);
+                if (res.code === 200 && res.data && res.data.base64) {
+                    showPreview(res.data.base64);
+                }
+            });
+        }
+
+        function testPickMedia() {
+            log('调用: 选取相册图片与视频');
+            window.JSBridge.call('pickMedia', { mediaType: 'all' }, function (res) {
+                log('回调: 选取相册图片与视频', res);
+                if (res.code === 200 && res.data && res.data.base64) {
+                    showPreview(res.data.base64);
+                }
+            });
+        }
+
+        function testScanQRCode() {
+            log('调用: 相机扫码');
+            window.JSBridge.call('scanQRCode', {}, function (res) {
+                log('回调: 相机扫码', res);
+            });
+        }
+
+        // 4. 麦克风权限
+        function testQueryMic() {
+            log('调用: 查询麦克风权限');
+            window.JSBridge.call('queryMicrophonePermission', {}, function (res) {
+                log('回调: 查询麦克风权限', res);
+            });
+        }
+
+        function testRequestMic() {
+            log('调用: 申请麦克风权限');
+            window.JSBridge.call('requestMicrophonePermission', {}, function (res) {
+                log('回调: 申请麦克风权限', res);
+            });
+        }
+
+        // 5. 文件下载与保存图片
+        function testDownloadFile() {
+            log('调用: 文件下载');
+            window.JSBridge.call('downloadFile', {
+                url: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
+                fileName: 'sample_doc.pdf'
+            }, function (res) {
+                log('回调: 文件下载', res);
+            });
+        }
+
+        function testSaveNetworkImage() {
+            log('调用: 下载网络图片并保存到系统相册');
+            window.JSBridge.call('saveNetworkImage', {
+                url: 'https://www.apple.com/v/apple-events/home/af/images/overview/meta/og__forcey4c21a2_large.png'
+            }, function (res) {
+                log('回调: 下载网络图片并保存到系统相册', res);
+            });
+        }
+
+        function testGenerateQRCode() {
+            log('调用: 生成二维码图片并保存到相册');
+            window.JSBridge.call('generateQRCode', {
+                content: 'https://github.com',
+                size: 300,
+                saveToAlbum: true
+            }, function (res) {
+                log('回调: 生成二维码图片并保存到相册', res);
+                if (res.data && res.data.base64Image) {
+                    showPreview(res.data.base64Image);
+                }
+            });
+        }
+
+        // 6. 外部链接
+        function testOpenExternalLink() {
+            log('调用: 打开外部链接');
+            window.JSBridge.call('openExternalLink', {
+                url: 'https://www.apple.com'
+            }, function (res) {
+                log('回调: 打开外部链接', res);
+            });
+        }
+    </script>
+</body>
+</html>
